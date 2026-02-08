@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Nos maillots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Nos maillots disponibles</h1>
+  <p>Choisissez votre maillot et contactez-nous sur WhatsApp</p>
+</header>
+
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="produits.html">Maillots</a>
+  <a href="contact.html">Contact</a>
+</nav>
+<section class="hero">
+  <div class="hero-content">
+    <h2>Les meilleurs maillots de football ⚽</h2>
+    <p>Qualité premium • Prix abordables • Commande rapide via WhatsApp</p>
+    <a href="#products" class="hero-btn">Voir les maillots</a>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- INTRO -->
+  <section>
+    <h2>Vente de maillots de football</h2>
+    <p class="subtitle">
+      Maillots de bonne qualité, prix abordables et commande simple via WhatsApp.
+    </p>
+  </section>
+
+  <!-- RECHERCHE -->
+  <section>
+    <input
+      type="text"
+      id="search"
+      placeholder="Rechercher un maillot..."
+      onkeyup="searchProduct()"
+    >
+  </section>
+
+  <!-- PRODUITS -->
+  <section>
+    <div class="products" id="products">
+      <!-- Les maillots sont injectés par JavaScript -->
+    </div>
+  </section>
+
+  <!-- PANIER -->
+  <section>
+    <h3>🛒 Mon panier</h3>
+    <ul id="cart"></ul>
+    <p><strong>Total :</strong> <span id="total">0</span> FCFA</p>
+    <button class="btn" onclick="sendWhatsApp()">Commander via WhatsApp</button>
+  </section>
+
+  <!-- AVANTAGES -->
+  <section>
+    <h3>Pourquoi nous choisir ?</h3>
+    <ul>
+      <li>✔️ Produits de bonne qualité</li>
+      <li>✔️ Prix abordables</li>
+      <li>✔️ Commande simple via WhatsApp</li>
+      <li>✔️ Service client disponible</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section>
+    <h3>Contact</h3>
+    <p>📞 WhatsApp : 78 540 52 52</p>
+    <p>📍 Localisation : Dakar</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 - Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
